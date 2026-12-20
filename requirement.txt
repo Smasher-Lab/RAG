@@ -1,0 +1,6 @@
+pymupdf
+pydantic
+fastapi
+uvicorn
+chromadb
+numpy
