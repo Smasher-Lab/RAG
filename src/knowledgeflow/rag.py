@@ -1,6 +1,6 @@
-
 from knowledgeflow.vector_store import search_chunks
-from knowledgeflow.llm import generate_answer
+from knowledgeflow.llm  import generate_answer
+from knowledgeflow.pdf_extractor import extract_text
 
 def ask_question(query):
 
@@ -9,6 +9,7 @@ def ask_question(query):
 
     # Extract retrieved text
     chunks = results["documents"][0]
+    print(chunks)
 
     # Combine chunks into context
     context = "\n\n".join(chunks)
